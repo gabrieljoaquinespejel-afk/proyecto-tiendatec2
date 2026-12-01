@@ -1,5 +1,8 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>tienda tec - Agregar Producto</title>
     </head>
     <body> 
@@ -8,7 +11,7 @@
             <nav>
                 <a href="index.php">Inicio</a> 
                 <a href="index.php">Catalogo</a> 
-                <a href="index.php">Contacto</a> 
+                <a href="index.php" aria-current="page">Contacto</a> 
             </nav> 
         </header>
         <main>
