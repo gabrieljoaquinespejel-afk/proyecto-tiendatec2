@@ -1,13 +1,16 @@
-<html>
+<<!DOCTYPE html>
+<html lang="es">
     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>tienda tec</title>
         <link rel="stylesheet" href="assets/css/estilos.css">
     </head>
     <body> 
         <header>
             <h1>bienvenido a tienda tec</h1>
-            <nav>
-                <a href="index.php">Inicio</a> 
+            <nav aria-label="principal">
+                <a href="index.php" aria-current="page">Inicio</a> 
                 <a href="index.php">Catalogo</a> 
                 <a href="index.php">Contacto</a> 
             </nav> 
