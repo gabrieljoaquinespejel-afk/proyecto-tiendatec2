@@ -1,3 +1,10 @@
+<?php
+require_once __DIR__ . '/../src/repositorios/RepositorioProductos.php';
+require_once __DIR__ . '/../src/vistas/funciones.php';
+
+$repo = new RepositorioProductos(__DIR__ . '/../datos/datos.json');
+$productos = $repo->obtenerTodos();
+?>
 <!DOCTYPE html>
 <html lang="es">
     <head>
@@ -11,57 +18,17 @@
             <h1>bienvenido a tienda tec</h1>
             <nav aria-label="principal">
                 <a href="index.php">Inicio</a> 
-                <a href="index.php" aria-current="page">Catalogo</a> 
-                <a href="index.php">Contacto</a> 
+                <a href="productos.php" aria-current="page">Catalogo</a> 
+                <a href="contacto.php">Contacto</a> 
             </nav> 
         </header>
         <main>
             <h2>Catalogo de productos</h2>
             <a href="agregar-producto.php" class="boton-agregar">Agregar producto +</a>
             <section class="tarjetas-productos">
-                <article>
-                    <img src="https://placehold.co/200x150" alt="Detalle de foto">
-                    <div class="tarjeta-productos-info"> 
-                        <h3>Mouse inalámbrico</h3>
-                        <p class="etiqueta-categoria">Categoria: perifericos</p>
-                        <p class="tarjeta-producto-precio">Precio: $499.00</p>
-                        <p class="texto-secundario">Descripción: Mouse inalámbrico con sensor óptico y diseño ergonómico.</p>
-                        <a class="enlace-detalle" href="producto-detalle.php?id=1">Ver detalles</a>
-                    </div>
-                </article>
-
-               <article>
-                    <img src="https://placehold.co/200x150" alt="Detalle de foto">
-                    <div class="tarjeta-productos-info"> 
-                        <h3>Mouse inalámbrico</h3>
-                        <p class="etiqueta-categoria">Categoria: perifericos</p>
-                        <p class="tarjeta-producto-precio">Precio: $499.00</p>
-                        <p class="texto-secundario">Descripción: Mouse inalámbrico con sensor óptico y diseño ergonómico.</p>
-                        <a class="enlace-detalle" href="producto-detalle.php?id=1">Ver detalles</a>
-                    </div>
-                </article>
-
-                <article>
-                    <img src="https://placehold.co/200x150" alt="Detalle de foto">
-                    <div class="tarjeta-productos-info"> 
-                        <h3>Mouse inalámbrico</h3>
-                        <p class="etiqueta-categoria">Categoria: perifericos</p>
-                        <p class="tarjeta-producto-precio">Precio: $499.00</p>
-                        <p class="texto-secundario">Descripción: Mouse inalámbrico con sensor óptico y diseño ergonómico.</p>
-                        <a class="enlace-detalle" href="producto-detalle.php?id=1">Ver detalles</a>
-                    </div>
-                </article>
-
-                <article>
-                    <img src="https://placehold.co/200x150" alt="Detalle de foto">
-                    <div class="tarjeta-productos-info"> 
-                        <h3>Mouse inalámbrico</h3>
-                        <p class="etiqueta-categoria">Categoria: perifericos</p>
-                        <p class="tarjeta-producto-precio">Precio: $499.00</p>
-                        <p class="texto-secundario">Descripción: Mouse inalámbrico con sensor óptico y diseño ergonómico.</p>
-                        <a class="enlace-detalle" href="producto-detalle.php?id=1">Ver detalles</a>
-                    </div>
-                </article>
+                <?php foreach ($productos as $producto): ?>
+                    <?= tarjetaProducto($producto) ?>
+                <?php endforeach; ?>
             </section>
         </main>
 

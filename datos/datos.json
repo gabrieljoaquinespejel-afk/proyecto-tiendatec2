@@ -1,20 +1,68 @@
-[
-  {
-    "id": 1,
-    "nombre": "Mouse inalámbrico",
-    "categoria": "Periféricos",
-    "precio": 499.00,
-    "descripcion": "Mouse inalámbrico con sensor óptico y diseño ergonómico.",
-    "stock": 25,
-    "imagen": "mouse.jpg"
-  },
-  {
-    "id": 2,
-    "nombre": "Teclado mecánico",
-    "categoria": "Periféricos",
-    "precio": 899.00,
-    "descripcion": "Teclado mecánico con retroiluminación RGB y switches de alta calidad.",
-    "stock": 12,
-    "imagen": "teclado.jpg"
-  }
-]
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Periféricos"
+    },
+    {
+      "id": 2,
+      "nombre": "Audio"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Mouse inalámbrico",
+      "categoria": "Periféricos",
+      "precio": 499.00,
+      "descripcion": "Mouse inalámbrico con sensor óptico y diseño ergonómico.",
+      "stock": 25,
+      "imagen": "mouse.jpg"
+    },
+    {
+      "id": 2,
+      "nombre": "Teclado mecánico",
+      "categoria": "Periféricos",
+      "precio": 899.00,
+      "descripcion": "Teclado mecánico con retroiluminación RGB y switches de alta calidad.",
+      "stock": 12,
+      "imagen": "teclado.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Audífonos Inalámbricos",
+      "categoria": "Audio",
+      "precio": 850.00,
+      "descripcion": "Audífonos Bluetooth con cancelación de ruido activa.",
+      "stock": 0,
+      "imagen": "audifonos.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Monitor 24 pulgadas",
+      "categoria": "Periféricos",
+      "precio": 2499.00,
+      "descripcion": "Monitor Full HD IPS de 75Hz con bordes ultradelgados.",
+      "stock": 8,
+      "imagen": "monitor.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Micrófono condensador USB",
+      "categoria": "Audio",
+      "precio": 1150.00,
+      "descripcion": "Micrófono cardioide ideal para streaming y videollamadas.",
+      "stock": 5,
+      "imagen": "microfono.jpg"
+    },
+    {
+      "id": 6,
+      "nombre": "Bocinas estéreo para PC",
+      "categoria": "Audio",
+      "precio": 380.00,
+      "descripcion": "Altavoces compactos con alimentación USB y control de volumen.",
+      "stock": 18,
+      "imagen": "bocinas.jpg"
+    }
+  ]
+}
